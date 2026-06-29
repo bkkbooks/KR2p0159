@@ -1,0 +1,81 @@
+canonical_identifier: bkk:krp/KR2p0159/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR2p0159/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 孔子詩論
+  identifiers:
+    krp: KR2p0159
+  tags:
+    kr-categories: KR2p
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0159.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR2p0159_001-CHANT.yaml, hash: 'sha256:64772e00c38e6166db66cc7175f8e828158978171ac47965bd4d5a28aa356932'}
+  - {seq: 2, filename: KR2p0159_002-CHANT.yaml, hash: 'sha256:91a92f8b5b2ba4dbd91e949045623787b7e42cac0ddb8f75603aac78173de0d7'}
+  - {seq: 3, filename: KR2p0159_003-CHANT.yaml, hash: 'sha256:f5bf16319e0c0753084459afc9e1e53859fa9da5b11a78ef55e9d57cd8c4b9d0'}
+  - {seq: 4, filename: KR2p0159_004-CHANT.yaml, hash: 'sha256:224835806ba96aa383829e4ca6a7463fdf14abea29525499e69e984a73ceeae2'}
+  - {seq: 5, filename: KR2p0159_005-CHANT.yaml, hash: 'sha256:ad4b8c953ea8d571161b2f78aea0580b49c61d7275cef5f80b329f88a4688b31'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2p0159_001-CHANT.markers.yaml, hash: 'sha256:ce9ff8eabbe3ecd1879f1e5d6b00f01c4359e0e5adcd444eac0f53129b9a7c71'}
+  - {seq: 2, role: markers, filename: assets/KR2p0159_002-CHANT.markers.yaml, hash: 'sha256:dc82a86cd4949e8521dcdb332ea20d1675a599d65fef16153050b804cb930d87'}
+  - {seq: 3, role: markers, filename: assets/KR2p0159_003-CHANT.markers.yaml, hash: 'sha256:0af352b07bbda6c2192d988db0799eb836c6578a0235eae1741f97021b41c74d'}
+  - {seq: 4, role: markers, filename: assets/KR2p0159_004-CHANT.markers.yaml, hash: 'sha256:6afa4c82c70d76b6946289c48f4b9e2b958f647402ec3038fef4ec846a3a9040'}
+  - {seq: 5, role: markers, filename: assets/KR2p0159_005-CHANT.markers.yaml, hash: 'sha256:5da8c6839e1e1e3272f8ebb717ff7bd0da9c423cfa421a68bff5404705896653'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2p0159_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 111
+  label: 一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR2p0159_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 291
+  label: 二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR2p0159_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 151
+  label: 三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR2p0159_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 314
+  label: 四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR2p0159_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 211
+  label: 五
+  type: section
+  level: 1
+hash: sha256:4dc27a3e929908cfe97422dec24d99fe8b9e39138f2be9ab10756dbf3f0ba961

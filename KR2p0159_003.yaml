@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2p0159/chant/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三如此何斯誚之矣離其所愛必曰吾奚捨之賓贈是也孔子曰蟋蟀知戁螽斯君子北風不絶人之怨子立不卷耳不知人涉溱其絶芣苡士角枕婦河水知惡而不閔牆有茨慎密而不知言青蠅知君子陽陽小人有兔不逢時大田之卒章知言而有禮小明不忠邶柏舟悶谷風負蓼莪有孝志隰有萇楚得而悔之也東方未明有利始將仲之言不可不畏也揚之水其愛婦悡采葛之愛婦
+  hash: sha256:d19022100b7957f94b81bad08f65d91ea6484c156c644421ce36d92a90002d94
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2p0159_CHANT_003-1a.1-h}
+metadata:
+  title: 孔子詩論
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2p0159.xml
+hash: sha256:ead712385975f2f8b7b4b9cb4b17845ec05da1472fa863b114e73ef3231eefb3
