@@ -36,6 +36,7 @@ markers:
   - {type: 'tls:seg', offset: 33, content: '', id: KR2p0159_CHANT_003-1a.10}
   - {type: punctuation, offset: 33, content: 《, id: KR2p0159_CHANT_003-bkkpn21}
   - {type: punctuation, offset: 35, content: 》, id: KR2p0159_CHANT_003-bkkpn22}
+  - {type: substitution, offset: 36, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20837}}
   - {type: punctuation, offset: 40, content: ，, id: KR2p0159_CHANT_003-bkkpn23}
   - {type: 'tls:seg', offset: 40, content: '', id: KR2p0159_CHANT_003-1a.11}
   - {type: punctuation, offset: 40, content: 《, id: KR2p0159_CHANT_003-bkkpn24}
@@ -58,9 +59,11 @@ markers:
   - {type: 'tls:seg', offset: 48, content: '', id: KR2p0159_CHANT_003-1a.14}
   - {type: punctuation, offset: 48, content: 《, id: KR2p0159_CHANT_003-bkkpn39}
   - {type: punctuation, offset: 50, content: 》, id: KR2p0159_CHANT_003-bkkpn40}
+  - {type: substitution, offset: 51, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20837}}
   - {type: punctuation, offset: 52, content: ，, id: KR2p0159_CHANT_003-bkkpn41}
   - {type: 'tls:seg', offset: 52, content: '', id: KR2p0159_CHANT_003-1a.15}
   - {type: punctuation, offset: 52, content: 《, id: KR2p0159_CHANT_003-bkkpn42}
+  - {type: substitution, offset: 53, original: 苢, replacement: 苡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20345}}
   - {type: punctuation, offset: 54, content: 》, id: KR2p0159_CHANT_003-bkkpn43}
   - {type: punctuation, offset: 55, content: 。, id: KR2p0159_CHANT_003-bkkpn44}
   - {type: 'tls:seg', offset: 55, content: '', id: KR2p0159_CHANT_003-1a.16}
@@ -239,4 +242,4 @@ markers:
   - {type: punctuation, offset: 151, content: □, id: KR2p0159_CHANT_003-bkkpn197}
   - {type: xml-element, offset: 151, content: '', id: KR2p0159_CHANT_003-bkkxmlele2, name: p, role: close}
   back: []
-hash: sha256:25fb052ba7295abdd5d0a371a2021ffec4ac64ee8d4d4286790a6d0a2cc77a83
+hash: sha256:558b6bb04433a52bfb9756adbba7c987fa442f26d560a03009b2fe83354a01f8
